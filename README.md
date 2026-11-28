@@ -10,6 +10,7 @@ This extension integrates Tripo into ComfyUI, allowing users to generate 3D mode
 > See [CHANGELOG.md](CHANGELOG.md).
 
 ## ChangeLog
+- 20261128: 2.0.1 — retire `v2.5-20250123` on Generate / Texture nodes and switch Segment mesh default to `v2.0-20260430` (removing `v1.0-20250506`; Complete mesh stays `v1.0-20250506`)
 - 20261015: 2.0.0 — migrate to Tripo API v3 (requires `tripo3d>=1.0.0,<2.0.0`); add **Tripo: Smart UV** node; Rig v2.5 / v3.0 and more skeleton specs; texture v3.5 (`fast`, `delight`); smart low poly v3.0 with Smart UV; mesh completion mode; deprecate **Refine** and **Stylize** (no longer supported by Tripo; the nodes stop with an explanation)
 - 20260630: support Mesh Segmentation v2.0; support `model_url` for direct URL import
 - 20260528: add import model
@@ -25,7 +26,7 @@ This extension integrates Tripo into ComfyUI, allowing users to generate 3D mode
 - Generate 3D models from text prompts
 - Generate 3D models from images
 - Import models from URL (`model_url`)
-- Mesh Segmentation (v1 and v2.0) and mesh completion
+- Mesh Segmentation (v2.0) and mesh completion (v1.0)
 - Smart low poly (v2.0 / v3.0) and Smart UV
 - Animate 3D models
 - Convert format and retopologize

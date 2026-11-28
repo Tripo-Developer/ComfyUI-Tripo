@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.1 (2026-12)
+
+### Changed
+
+- Removed retired `v2.5-20250123` from **Generate** and **Texture** model dropdowns (`apiv3` returns `400 / 2015` for `v2.5-20250123`).
+- Updated **Tripo: Segment mesh** (`TripoMeshSegmentation`) to `v2.0-20260430` (default) and removed retired `v1.0-20250506`; **Tripo: Complete mesh** (`TripoMeshCompletion`) keeps `v1.0-20250506`.
+- Migrated repository metadata and Comfy Registry publish workflow to `Tripo-Developer/ComfyUI-Tripo` (`main` branch only).
+
 ## 2.0.0 (2026-10)
 
 The Tripo v2 API is shut down on 2026-10-31. This release runs every node on Tripo API v3 through
