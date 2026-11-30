@@ -153,7 +153,7 @@ class TripoAPIDraft:
                 "image_left": ("IMAGE",),
                 "image_back": ("IMAGE",),
                 "image_right": ("IMAGE",),
-                "model_version": (["v1.4-20240625", "v2.5-20250123", "v3.0-20250812", "v3.1-20260211", "P1-20260311", "P2-20260801"], {"default": "v3.1-20260211"}),
+                "model_version": (["v1.4-20240625", "v3.0-20250812", "v3.1-20260211", "P1-20260311", "P2-20260801"], {"default": "v3.1-20260211"}),
                 "texture": ("BOOLEAN", {"default": True}),
                 "pbr": ("BOOLEAN", {"default": True}),
                 "image_seed": ("INT", {"default": 42}),
@@ -295,7 +295,7 @@ class TripoTextureModel:
                 "model_info": ("MODEL_INFO",),
             },
             "optional": {
-                "model_version": (["v2.5-20250123", "v3.0-20250812", "v3.5-20260815"], {"default": "v3.0-20250812"}),
+                "model_version": (["v3.0-20250812", "v3.5-20260815"], {"default": "v3.0-20250812"}),
                 "texture": ("BOOLEAN", {"default": True}),
                 "pbr": ("BOOLEAN", {"default": True}),
                 "texture_seed": ("INT", {"default": 42}),
@@ -635,7 +635,7 @@ class TripoMeshSegmentation:
         return {
             "required": {
                 "model_info": ("MODEL_INFO",),
-                "model_version": (["v1.0-20250506", "v2.0-20260430"], {"default": "v1.0-20250506"}),
+                "model_version": (["v2.0-20260430"], {"default": "v2.0-20260430"}),
             },
             "optional": {
                 "segmentation_granularity": (["simple", "balanced", "detailed"], {"default": "balanced"}),

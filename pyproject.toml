@@ -1,12 +1,12 @@
 [project]
 name = "comfyui-tripo"
 description = "Custom nodes for using [a/Tripo](https://www.tripo3d.ai/) in ComfyUI to create 3D from text and image prompts."
-version = "2.0.0"
+version = "2.0.1"
 license = { file = "LICENSE" }
 dependencies = ["tripo3d>=1.0.0,<2.0.0"]
 
 [project.urls]
-Repository = "https://github.com/VAST-AI-Research/ComfyUI-Tripo"
+Repository = "https://github.com/Tripo-Developer/ComfyUI-Tripo"
 #  Used by Comfy Registry https://comfyregistry.org
 
 [tool.comfy]
